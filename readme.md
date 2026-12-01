@@ -18,6 +18,9 @@ Moondrop Old Fashioned memiliki desain yang mengingatkan kita pada headphone kla
 1. Tidak memiliki fitur noise cancelling, sehingga kurang cocok digunakan di lingkungan yang bising.
 2. Harga yang cukup tinggi dibandingkan dengan headphone lain di kelasnya, sehingga mungkin tidak terjangkau bagi semua orang.
 
+### Kesimpulan
+Moondrop Old Fashioned mengusung desain yang membuat kita nostalgia dengan headphone klasik namun didukung dengan driver yang bisa memanjakan telinga para kaum audiophile. Dengan kualitas suara yang jernih dan bass yang kuat, Moondrop Old Fashioned menjadi pilihan yang tepat bagi mereka yang mencari headphone dengan kualitas suara yang baik dan desain yang elegan. Namun, harga yang cukup tinggi dan tidak adanya fitur noise cancelling mungkin menjadi pertimbangan bagi beberapa orang sebelum membeli headphone ini.
+
 ```
 Moondrop Old Fashioned mengusung desain retro namun didukung dengan teknologi moderen
  ```
