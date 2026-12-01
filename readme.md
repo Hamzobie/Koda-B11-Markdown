@@ -1,38 +1,26 @@
-# Train With Koda
+# Moondrop Old Fashioned
+![Moondrop Old Fashioned](Old_Fashioned.jpg)
 
-![logo koda](logo_koda.png)
+**Moondrop old fashioned** adalah sebuah headphone keluaran moondrop dengan menggunakan driver 41mm dynamic. Headphone ini memiliki desain yang elegan dan nyaman digunakan untuk mendengarkan musik dalam jangka waktu yang lama. Dengan kualitas suara yang jernih dan bass yang kuat, Moondrop Old Fashioned menjadi pilihan yang tepat bagi para audiophile.
 
-## Kenapa Harus Belajar ***Coding***?
+## Spesifikasi
+- Driver: 40mm dynamic
+- Impedance: 32 *ohm*
+- Frequency Response: 20Hz - 20kHz
+- Sensitivity: 98dB
 
-Ditengah era digital ini, ***coding*** menjadi salah satu skill yang sangat dibutuhkan. Dengan menguasai *coding*, kita bisa membuat aplikasi, website, dan berbagai solusi digital lainnya. Selain itu, ***coding*** juga melatih logika dan kemampuan problem solving kita.
+## Review
+Moondrop Old Fashioned memiliki desain yang mengingatkan kita pada headphone klasik namun diberikan sentuhan moderen. Dengan menggunakan driver 40mm dynamic, headphone ini mampu menghasilkan suara yang jernih dan detail. Bass yang dihasilkan cukup kuat namun tidak mengganggu mid dan treble, sehingga cocok untuk berbagai genre musik. Akan tetapi device ini tidak serta merta cocok untuk semua orang, karena beberapa orang mungkin lebih menyukai suara yang lebih hangat atau lebih terang. Namun secara keseluruhan, Moondrop Old Fashioned adalah pilihan yang baik bagi mereka yang mencari headphone dengan kualitas suara yang baik dan desain yang elegan. berikut kelebihan dan kekurangan dari Moondrop Old Fashioned.
+### Kelebihan
+1. Memiliki profile suara dengan bass yang punchy dan mid yang jelas, cocok untuk berbagai genre musik.
+2. menggunakan kabel OFC dengan 2 pin connector yang dapat dilepas, sehingga memudahkan untuk mengganti kabel jika rusak.
+### Kekurangan
+1. Tidak memiliki fitur noise cancelling, sehingga kurang cocok digunakan di lingkungan yang bising.
+2. Harga yang cukup tinggi dibandingkan dengan headphone lain di kelasnya, sehingga mungkin tidak terjangkau bagi semua orang.
 
-## Kenapa Harus Belajar di Koda?
-### 1. Life changing experience
-dengan belajar di koda, kita bisa mendapatkan pengalaman belajar yang mengubah hidup kita. Kita akan belajar dari mentor-mentor berpengalaman, bekerja dalam tim, dan mengerjakan proyek-proyek nyata yang akan memperkuat portofolio kita.
-### 2. Industry relevant curriculum
-Koda memiliki kurikulum yang relevan dengan industri. Materi yang diajarkan selalu diperbarui sesuai dengan kebutuhan pasar kerja, sehingga kita akan siap menghadapi tantangan di dunia kerja.
-### 3. Job placement support
-Koda juga menyediakan dukungan placement kerja, membantu peserta didik menemukan peluang karier yang sesuai dengan minat dan kemampuan mereka.
-
-## Kata Alumni
- > Rico Andrian
- >>"Mulai dari nol' pasti kita sering dengar kalimat itu. Nah itu yang saya rasakan di sini. Masuk dengan tangki kosong lalu keluar dengan tangki yang terisi. Dengan mentor yang family friendly, pengajaran yang baik, dan teman-teman yang asik sangat mendukung proses belajar saya. Tak hanya teknikal namun softskill juga saya dapatkan. Terakhir, program ISA yang sangat membantu saya. So, let's get it on"
----
-
- ## Jadwal Bootcamp
- 1. **Batch Januari** : 15 Januari - 15 Maret 2026
- 1. **Batch Februari** : 15 Februari - 15 April 2026
-
- ---
-
-## Alur bootcamp
-- **Pendaftaran** : Peserta mendaftar melalui website Koda Bootcamp.
-- **Seleksi** : Peserta melalui proses seleksi yang meliputi test dan wawancara.
-- **Pembelajaran** : Peserta mengikuti sesi pembelajaran yang diselenggarakan oleh mentor.
-- Penyaluran kerja : Koda membantu peserta dalam mencari peluang kerja melalui program placement.
----
-
-```js
-console.log("Hack your Future!");
 ```
-### [Daftar Sekarang](https://www.kodacademy.id/form)
+Moondrop Old Fashioned mengusung desain retro namun didukung dengan teknologi moderen
+ ```
+
+
+
