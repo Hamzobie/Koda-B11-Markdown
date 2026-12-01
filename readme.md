@@ -25,5 +25,7 @@ Moondrop Old Fashioned mengusung desain yang membuat kita nostalgia dengan headp
 Moondrop Old Fashioned mengusung desain retro namun didukung dengan teknologi moderen
  ```
 
+ ### [Link Pembelian](https://www.tokopedia.com/bestdealofficial/moondrop-old-fashioned-40mm-dynamic-driver-on-ear-open-back-headphone-original-garansi-resmi-1-tahun-1733992961985840524-1736386269189342604?extParam=ivf%3Dtrue%26keyword%3Dold+fashioned+moondrop%26search_id%3D202612010311189DE6D14FFF98061036MR%26src%3Dsearch)
+
 
 
